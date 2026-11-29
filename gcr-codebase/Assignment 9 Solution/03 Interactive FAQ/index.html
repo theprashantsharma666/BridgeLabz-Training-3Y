@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive FAQ</title>
+    <style>
+        .faq-item {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+        .faq-question {
+            cursor: pointer;
+            color: black;
+        }
+        .faq-answer {
+            display: none;
+        }
+        input {
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frequently Asked Questions</h1>
+    </header>
+    <main>
+        <section class="faq-item">
+            <h3 class="faq-question">1. What is HTML?</h3>
+            <div class="faq-answer">
+                <p>HTML is used to create web pages.</p>
+                <input type="text" placeholder="Enter your answer">
+            </div>
+        </section>
+        <section class="faq-item">
+            <h3 class="faq-question">2. What is CSS?</h3>
+            <div class="faq-answer">
+                <p>CSS is used to style web pages.</p>
+                <input type="text" placeholder="Enter your answer">
+            </div>
+        </section>
+        <section class="faq-item">
+            <h3 class="faq-question">3. What is JavaScript?</h3>
+            <div class="faq-answer">
+                <p>JavaScript is used to make web pages interactive.</p>
+                <input type="text" placeholder="Enter your answer">
+            </div>
+        </section>
+        <section class="faq-item">
+            <h3 class="faq-question">4. What is jQuery?</h3>
+            <div class="faq-answer">
+                <p>jQuery is a JavaScript library.</p>
+                <input type="text" placeholder="Enter your answer">
+            </div>
+        </section>
+        <section class="faq-item">
+            <h3 class="faq-question">5. What is a website?</h3>
+            <div class="faq-answer">
+                <p>A website is a collection of web pages.</p>
+                <input type="text" placeholder="Enter your answer">
+            </div>
+        </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
