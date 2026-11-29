@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Courses</title>
+    <style>
+        .course {
+            border: 1px solid gray;
+            padding: 12px;
+            margin: 10px;
+        }
+        .highlight {
+            background-color: yellow;
+        }
+        button {
+            padding: 8px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Search Courses</h1>
+    </header>
+    <main>
+        <input type="text" id="search" placeholder="Search courses">
+        <button id="clear">Clear Search</button>
+        <p id="count">Total Courses: 5</p>
+        <section id="courseList">
+            <div class="course">
+                <h3>HTML Basics</h3>
+                <p>Learn the basics of HTML and web page structure.</p>
+            </div>
+            <div class="course">
+                <h3>CSS Styling</h3>
+                <p>Learn how to style websites using CSS.</p>
+            </div>
+            <div class="course">
+                <h3>JavaScript Programming</h3>
+                <p>Learn JavaScript for interactive websites.</p>
+            </div>
+            <div class="course">
+                <h3>jQuery Basics</h3>
+                <p>Learn jQuery and its useful functions.</p>
+            </div>
+            <div class="course">
+                <h3>Python Programming</h3>
+                <p>Learn programming using Python language.</p>
+            </div>
+        </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
