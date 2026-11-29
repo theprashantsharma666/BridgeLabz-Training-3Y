@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real-Time Live Search</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+        input {
+            padding: 10px;
+            width: 300px;
+        }
+        #results {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .product {
+            border: 1px solid gray;
+            padding: 15px;
+            width: 150px;
+        }
+        .product img {
+            width: 120px;
+            height: 100px;
+        }
+        #loading {
+            color: blue;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Product Live Search</h1>
+</header>
+
+<main>
+    <section>
+        <label for="search">Search Product:</label>
+        <input type="text" id="search" placeholder="Enter product name">
+
+        <p id="loading"></p>
+
+        <div id="results"></div>
+    </section>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
