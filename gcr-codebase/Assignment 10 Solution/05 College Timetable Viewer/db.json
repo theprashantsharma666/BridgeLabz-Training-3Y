@@ -1,0 +1,46 @@
+{
+    "timetable": [
+        {
+            "id": 1,
+            "day": "Monday",
+            "subject": "HTML",
+            "faculty": "Mr. Rahul",
+            "time": "9:00 AM - 10:00 AM"
+        },
+        {
+            "id": 2,
+            "day": "Monday",
+            "subject": "JavaScript",
+            "faculty": "Ms. Priya",
+            "time": "10:00 AM - 11:00 AM"
+        },
+        {
+            "id": 3,
+            "day": "Tuesday",
+            "subject": "CSS",
+            "faculty": "Mr. Amit",
+            "time": "9:00 AM - 10:00 AM"
+        },
+        {
+            "id": 4,
+            "day": "Wednesday",
+            "subject": "jQuery",
+            "faculty": "Ms. Neha",
+            "time": "11:00 AM - 12:00 PM"
+        },
+        {
+            "id": 5,
+            "day": "Thursday",
+            "subject": "AJAX",
+            "faculty": "Mr. Karan",
+            "time": "10:00 AM - 11:00 AM"
+        },
+        {
+            "id": 6,
+            "day": "Friday",
+            "subject": "Python",
+            "faculty": "Ms. Priya",
+            "time": "12:00 PM - 1:00 PM"
+        }
+    ]
+}
