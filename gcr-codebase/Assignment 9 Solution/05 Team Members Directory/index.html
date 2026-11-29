@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Members Directory</title>
+    <style>
+        .department {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 15px;
+        }
+        .manager {
+            background-color: lightblue;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .employee {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid lightgray;
+        }
+        .contact {
+            display: none;
+            color: green;
+        }
+        .highlight {
+            background-color: lightyellow;
+        }
+        button {
+            margin: 5px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Team Members Directory</h1>
+    </header>
+    <main>
+        <section class="department">
+            <h2>Development Department</h2>
+            <div class="manager">Manager: Rahul</div>
+            <div class="team-members">
+                <div class="employee">
+                    <span class="employee-name">Amit</span>
+                    <p class="contact">Email: amit@gmail.com</p>
+                </div>
+                <div class="employee">
+                    <span class="employee-name">Priya</span>
+                    <p class="contact">Email: priya@gmail.com</p>
+                </div>
+                <div class="employee">
+                    <span class="employee-name">Karan</span>
+                    <p class="contact">Email: karan@gmail.com</p>
+                </div>
+            </div>
+            <button class="collapse">Collapse/Expand Team</button>
+        </section>
+        <section class="department">
+            <h2>Marketing Department</h2>
+            <div class="manager">Manager: Neha</div>
+            <div class="team-members">
+                <div class="employee">
+                    <span class="employee-name">Riya</span>
+                    <p class="contact">Email: riya@gmail.com</p>
+                </div>
+                <div class="employee">
+                    <span class="employee-name">Vikas</span>
+                    <p class="contact">Email: vikas@gmail.com</p>
+                </div>
+            </div>
+            <button class="collapse">Collapse/Expand Team</button>
+        </section>
+        <button id="randomEmployee">Select Random Employee</button>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
