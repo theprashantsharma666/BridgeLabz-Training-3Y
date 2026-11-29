@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Highlight</title>
+    <style>
+        .product {
+            border: 1px solid black;
+            padding: 15px;
+            margin: 10px;
+            width: 200px;
+            display: inline-block;
+            cursor: pointer;
+        }
+        .highlight {
+            background-color: lightblue;
+        }
+        .selected {
+            color: red;
+            font-weight: bold;
+        }
+        [data-discount="yes"] {
+            border: 2px solid green;
+            background-color: lightyellow;
+        }
+        .product-details {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Products</h1>
+    </header>
+    <main>
+        <div class="product" data-discount="yes" data-stock="yes">
+            <h3>Mobile Phone</h3>
+            <p>Price: $500</p>
+            <button class="favorite">♡ Favorite</button>
+            <p class="product-details">Latest mobile phone with great features.</p>
+        </div>
+        <div class="product" data-discount="no" data-stock="yes">
+            <h3>Laptop</h3>
+            <p>Price: $800</p>
+            <button class="favorite">♡ Favorite</button>
+            <p class="product-details">Powerful laptop for work and study.</p>
+        </div>
+        <div class="product" data-discount="yes" data-stock="no">
+            <h3>Headphones</h3>
+            <p>Price: $100</p>
+            <button class="favorite">♡ Favorite</button>
+            <p class="product-details">Wireless headphones with clear sound.</p>
+        </div>
+        <div class="product" data-discount="no" data-stock="yes">
+            <h3>Smart Watch</h3>
+            <p>Price: $150</p>
+            <button class="favorite">♡ Favorite</button>
+            <p class="product-details">Smart watch with fitness tracking.</p>
+        </div>
+        <div class="product" data-discount="yes" data-stock="no">
+            <h3>Camera</h3>
+            <p>Price: $600</p>
+            <button class="favorite">♡ Favorite</button>
+            <p class="product-details">Digital camera for high-quality photos.</p>
+        </div>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
