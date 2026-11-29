@@ -1,0 +1,34 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "name": "Laptop",
+            "price": 45000,
+            "image": "https://placehold.co/120x100?text=Laptop"
+        },
+        {
+            "id": "2",
+            "name": "Mobile Phone",
+            "price": 18000,
+            "image": "https://placehold.co/120x100?text=Mobile"
+        },
+        {
+            "id": "3",
+            "name": "Headphones",
+            "price": 1500,
+            "image": "https://placehold.co/120x100?text=Headphones"
+        },
+        {
+            "id": "4",
+            "name": "Keyboard",
+            "price": 900,
+            "image": "https://placehold.co/120x100?text=Keyboard"
+        },
+        {
+            "id": "5",
+            "name": "Mouse",
+            "price": 500,
+            "image": "https://placehold.co/120x100?text=Mouse"
+        }
+    ]
+}
