@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-jQuery Widgets</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+        .widget {
+            border: 1px solid black;
+            padding: 15px;
+            margin: 15px 0;
+            width: 350px;
+        }
+        .active {
+            background-color: lightyellow;
+            border: 2px solid orange;
+        }
+        .slide {
+            display: none;
+            padding: 20px;
+            background-color: lightblue;
+        }
+        .slide:first-child {
+            display: block;
+        }
+        #modal {
+            display: none;
+            background-color: lightgray;
+            padding: 20px;
+            margin-top: 15px;
+            width: 250px;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .tooltip {
+            color: blue;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Multi-jQuery Widgets</h1>
+</header>
+
+<main>
+    <section class="widget" id="carouselWidget">
+        <h2>Carousel Slider</h2>
+
+        <div class="slide">Slide 1: Welcome</div>
+        <div class="slide">Slide 2: Learn jQuery</div>
+        <div class="slide">Slide 3: Thank You</div>
+
+        <button id="previous">Previous</button>
+        <button id="next">Next</button>
+    </section>
+
+    <section class="widget" id="modalWidget">
+        <h2>Notification Widget</h2>
+
+        <button id="showModal">Show Notification</button>
+
+        <div id="modal">
+            <p>This is a notification message!</p>
+            <button id="closeModal">Close</button>
+        </div>
+    </section>
+
+    <section class="widget" id="tooltipWidget">
+        <h2>Tooltip Widget</h2>
+
+        <p class="tooltip" title="This is a jQuery tooltip!">
+            Move your mouse here
+        </p>
+    </section>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    var jq1 = jQuery.noConflict();
+</script>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+    var jq2 = jQuery.noConflict();
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
