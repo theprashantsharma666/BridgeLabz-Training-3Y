@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-API Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+        .dashboard {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            border: 1px solid gray;
+            padding: 20px;
+            width: 150px;
+            text-align: center;
+        }
+        .count {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .skeleton {
+            background-color: lightgray;
+            color: transparent;
+            border-radius: 5px;
+        }
+        #message {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Multi-API Dashboard</h1>
+</header>
+
+<main>
+    <section class="dashboard">
+        <div class="card">
+            <h2>Total Users</h2>
+            <p class="count skeleton" id="users">000</p>
+        </div>
+
+        <div class="card">
+            <h2>Total Orders</h2>
+            <p class="count skeleton" id="orders">000</p>
+        </div>
+
+        <div class="card">
+            <h2>Total Products</h2>
+            <p class="count skeleton" id="products">000</p>
+        </div>
+    </section>
+
+    <p id="message"></p>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
