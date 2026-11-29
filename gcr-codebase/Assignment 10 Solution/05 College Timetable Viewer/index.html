@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Timetable Viewer</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+        select {
+            padding: 10px;
+            width: 200px;
+        }
+        .class {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px 0;
+            width: 350px;
+        }
+        #message {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>College Timetable Viewer</h1>
+</header>
+
+<main>
+    <section>
+        <label for="day">Select Day:</label>
+        <select id="day">
+            <option value="Monday">Monday</option>
+            <option value="Tuesday">Tuesday</option>
+            <option value="Wednesday">Wednesday</option>
+            <option value="Thursday">Thursday</option>
+            <option value="Friday">Friday</option>
+            <option value="Saturday">Saturday</option>
+        </select>
+
+        <div id="timetable"></div>
+        <p id="message"></p>
+    </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
